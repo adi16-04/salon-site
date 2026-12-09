@@ -1,0 +1,11 @@
+{
+  "description": "Explore Zahrat Al Batul Ladies Beauty Saloon in Abu Dhabi, view opening hours and location, and quickly connect by phone or social media.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "Zahrat Al Batul | Ladies Beauty Salon in Baniyas East, Abu Dhabi"
+}
