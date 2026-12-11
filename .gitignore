@@ -1,0 +1,12 @@
+# Dependencies - rebuild with `npm install`
+node_modules/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
