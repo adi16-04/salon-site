@@ -3,6 +3,9 @@
 Upload the contents of this folder to the subdomain's document root.
 
 ## Files
+
+Upload the `site/` folder only - the files below it become the live page.
+This README stays out of the upload so it is not published.
 - `index.html` - full-screen wrapper around the SalonOx booking page
 - `favicon.png` - same emblem as the main site
 
